@@ -1,8 +1,50 @@
+# ─── Python / FastAPI / Backend ───────────────────────────────────────────────
 .venv/
+venv/
+env/
 __pycache__/
-.DS_Store
 *.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ─── Environment variables ────────────────────────────────────────────────────
 .env
+.env.local
+.env.*.local
+*.env
+
+# ─── Testing ──────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# ─── LangGraph / LangChain cache ──────────────────────────────────────────────
+.langgraph_cache/
+langgraph_checkpoint.db
+
+# ─── PDF / Upload artifacts ───────────────────────────────────────────────────
+*.pdf
+uploads/
+tmp/
+
+# ─── Node / React / Vite / Frontend ──────────────────────────────────────────
 node_modules/
 dist/
-.pytest_cache/
+.vite/
+*.local
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
