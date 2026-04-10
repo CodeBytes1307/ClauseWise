@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python -m py_compile main.py core/extractor.py core/engine.py core/recommender.py core/dispute.py)",
+      "Bash(node -e ':*)",
+      "Bash(.venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000)",
+      "Bash(curl -s http://localhost:8000/)",
+      "Bash(kill %1)",
+      "Bash(node_modules/.bin/vite build:*)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(.venv/bin/pip install:*)",
+      "Bash(.venv/bin/python -c \"import groq; print\\('groq OK', groq.__version__\\)\")",
+      "Bash(.venv/bin/python -c ':*)",
+      "Bash(pkill -f \"uvicorn main:app\")",
+      "Bash(.venv/bin/uvicorn main:app --reload --port 8000)",
+      "Bash(npm run:*)",
+      "Bash(npm install:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(python3.11 -c \"import groq; print\\('ok'\\)\")",
+      "Bash(python3.11 -m pip install -r requirements.txt)",
+      "Bash(python3 -c \"from core.copay_analyzer import analyze_copay; print\\('import ok'\\)\")",
+      "Bash(python -m pytest tests/test_pii_redactor.py -v)",
+      "Bash(python3 -m pip install pytest -q)",
+      "Bash(python3 -m pytest tests/test_pii_redactor.py -v)",
+      "Bash(CLAUSEWISE_DEBUG=true uvicorn main:app --port 8000 --log-level info)",
+      "Bash(echo \"PID=$!\")",
+      "Bash(curl -s -X POST http://localhost:8000/dispute/start)",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 -c ':*)",
+      "Bash(grep -v \"^$\")",
+      "Bash(python3 -m pytest tests/test_pii_redactor.py -v -s)"
+    ]
+  }
+}
